@@ -12,8 +12,9 @@ createInertiaApp({
     title: (title) => (title ? `${title} - ${appName}` : appName),
     resolve: (name) =>
         resolvePageComponent(
-            `./pages/${name}.tsx`,
-            import.meta.glob('./pages/**/*.tsx'),
+            // PERBAIKAN: Menggunakan 'Pages' (P Kapital) agar sesuai dengan struktur folder Laravel
+            `./Pages/${name}.tsx`,
+            import.meta.glob('./Pages/**/*.tsx'),
         ),
     setup({ el, App, props }) {
         const root = createRoot(el);
@@ -29,5 +30,5 @@ createInertiaApp({
     },
 });
 
-// This will set light / dark mode on load...
+// Inisialisasi tema (Light/Dark mode) saat halaman dimuat
 initializeTheme();

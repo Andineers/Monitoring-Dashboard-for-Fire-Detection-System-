@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'blynk' => [
+        'token' => env('BLYNK_TOKEN'),
+        'base_url' => env('BLYNK_BASE_URL', 'https://sgp1.blynk.cloud'),
+    ],
+
 ];

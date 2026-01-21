@@ -41,3 +41,16 @@ export interface User {
     updated_at: string;
     [key: string]: unknown; // This allows for additional properties...
 }
+
+export interface SensorsLogs {
+    id: number;
+    temperature: number | null;
+    temperature_status: string | null;
+    smoke: number | null;
+    smoke_status: string | null;
+    fire_level: number | null;
+    fire_status: string | null;
+    fetched_at: Date | null;
+    created_at: string;
+    updated_at: string;
+}
